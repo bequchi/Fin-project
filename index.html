@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBuddy - აღმოაჩინე სამყარო</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="logo">Travel<span>Buddy</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">მთავარი</a></li>
+                <li><a href="#tours">ტურები</a></li>
+                <li><a href="#auth-section">ავტორიზაცია</a></li>
+                <li><a href="#contact">კონტაქტი</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Say hello to the world</h1>
+                <p>დაგეგმე დაუვიწყარი მოგზაურობა ჩვენთან ერთად. აღმოაჩინე ახალი ჰორიზონტები.</p>
+                <a href="#auth-section" style="text-decoration: none;">
+                    <button class="btn-primary">დაიწყე ახლავე</button>
+                </a>
+            </div>
+        </section>
+
+        <section id="tours" class="destinations">
+            <h2>პოპულარული ტურები</h2>
+            <div class="grid-container">
+                <div class="card"><img src="antarctica.avif" alt=""><div class="card-info"><h3>ანტარქტიდა</h3><p>ყინულოვანი ექსპედიცია.</p></div></div>
+                <div class="card"><img src="madagascar.jpg" alt=""><div class="card-info"><h3>მადაგასკარი</h3><p>ეგზოტიკური ბუნება.</p></div></div>
+                <div class="card"><img src="thailand.jpg" alt=""><div class="card-info"><h3>ტაილანდი</h3><p>ტროპიკული სამოთხე.</p></div></div>
+            </div>
+        </section>
+
+        <section id="auth-section" class="auth-section">
+            <div class="auth-container">
+                <h1>ავტორიზაცია</h1>
+                <div class="auth-box">
+                    <div class="auth-left">
+                        <form id="authForm">
+                            <div class="form-group">
+                                <label>ელ-ფოსტა</label>
+                                <input type="email" placeholder="example@mail.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label>პაროლი</label>
+                                <input type="password" required>
+                            </div>
+                            <button type="submit" class="submit-btn">შესვლა</button>
+                        </form>
+                    </div>
+
+                    <div class="divider"><span>ან</span></div>
+
+                    <div class="auth-right">
+                        <button class="social-btn">
+                            <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google"> Google-ით გაგრძელება
+                        </button>
+                        <button class="social-btn">
+                            <img src="https://www.svgrepo.com/show/475647/facebook-color.svg" alt="Facebook"> Facebook-ით გაგრძელება
+                        </button>
+                        <button class="social-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: 10px;">
+                                <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 6L12 13L2 6" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            რეგისტრაცია იმეილით
+                        </button>
+                    </div>
+                </div>
+                <div class="auth-footer-text">
+                    <a href="#">ვერ შედიხართ?</a>
+                    <p>Secure Login with reCAPTCHA subject to Google Terms & Privacy</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>კონტაქტი</h2>
+            <div class="contact-info-container">
+                <div class="contact-item"><h4>ტელეფონი</h4><p>+995 555 555 555</p></div>
+                <div class="contact-item"><h4>ელ-ფოსტა</h4><p>info@travelbuddy.ge</p></div>
+                <div class="contact-item"><h4>სამუშაო საათები</h4><p>10:00 - 18:00</p></div>
+            </div>
+        </section>
+    </main>
+
+    <button id="scrollTop">↑</button>
+    <footer><p>&copy; 2024 TravelBuddy. ყველა უფლება დაცულია.</p></footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
